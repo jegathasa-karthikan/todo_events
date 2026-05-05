@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <!-- App header -->
+        <div class="title-box">
+            <img src="todo1.png" alt="icon">
+            <h2 class="head">My Tasks</h2>
+        </div>
+        <p id="greeting"></p>
+
+        <!-- Task input area -->
+        <div id="inbox">
+            <input type="text" id="userinput" placeholder="Add a task..." aria-label="Add a task">
+            <input type="button" onclick="addData()" id="btn" value="+" aria-label="Add task">
+        </div>
+        <p id="message"></p>
+        <p id="taskSummary">0 tasks total - 0 active - 0 completed</p>
+
+        <!-- Filter controls -->
+        <div class="status">
+            <button class="box blue active" onclick="setFilter('all')" aria-label="Show all tasks">All (<span id="allCount">0</span>)</button>
+            <button class="box red" onclick="setFilter('pending')" aria-label="Show active tasks">Active (<span id="pendingCount">0</span>)</button>
+            <button class="box green" onclick="setFilter('completed')" aria-label="Show completed tasks">Completed (<span id="doneCount">0</span>)</button>
+        </div>
+
+        <!-- Tasks are rendered here by JavaScript -->
+        <div id="output"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
